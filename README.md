@@ -7,3 +7,4 @@ contract SetMessageB {
     string public message;
     function setB() public { message = "B"; }
 }
+Create basic storage contracts
