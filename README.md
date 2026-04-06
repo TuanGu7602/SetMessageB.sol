@@ -8,3 +8,4 @@ contract SetMessageB {
     function setB() public { message = "B"; }
 }
 Create basic storage contracts
+Improve variable naming
