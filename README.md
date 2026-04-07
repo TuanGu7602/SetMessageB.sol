@@ -9,3 +9,4 @@ contract SetMessageB {
 }
 Create basic storage contracts
 Improve variable naming
+Prepare for deployment 
