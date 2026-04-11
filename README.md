@@ -12,4 +12,4 @@ Improve variable naming
 Prepare for deployment 
 Add missing require statement
 Fix contract deployment issue
-
+Fix small typo
