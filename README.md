@@ -14,3 +14,4 @@ Add missing require statement
 Fix contract deployment issue
 Fix small typo
 Update documentation
+Fix incorrect return
